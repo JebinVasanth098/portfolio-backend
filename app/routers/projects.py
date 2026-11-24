@@ -16,7 +16,7 @@ async def get_projects() -> list[dict[str, Any]]:
           "links": [
             {
               "label": "GitHub",
-              "href": "https://github.com/JebinVasanth098/rate-limiter/"
+              "href": "https://rate-limiter-aknn.onrender.com/docs"
             }
           ]
         }
