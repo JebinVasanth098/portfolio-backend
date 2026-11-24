@@ -9,14 +9,14 @@ router = APIRouter(prefix="/api", tags=["projects"])
 async def get_projects() -> list[dict[str, Any]]:
     return [
         {
-          "slug": "WIP",
-          "name": "WIP(WORK IN PROGRESS!)",
-          "summary": "",
-          "stack": ["React", "FastAPI", "Python"],
+          "slug": "API_Rate_Limiter",
+          "name": "API Rate Limiter",
+          "summary": "API rate limiter implemented with FastAPI.",
+          "stack": ["In Progress"],
           "links": [
             {
-              "label": "Source",
-              "href": ""
+              "label": "GitHub",
+              "href": "https://github.com/JebinVasanth098/rate-limiter/"
             }
           ]
         }
