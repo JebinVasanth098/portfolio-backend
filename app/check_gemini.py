@@ -19,5 +19,5 @@ except ModuleNotFoundError as exc:
 from google import genai
 
 client = genai.Client()
-r = client.models.generate_content(model=os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite"), contents="Say hello")
+r = client.models.generate_content(model=os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite"), contents="hello")
 print(r.text)

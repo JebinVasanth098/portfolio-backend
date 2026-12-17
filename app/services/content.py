@@ -61,3 +61,41 @@ def body_to_text(body):
         else:
             parts.append(b["content"])
     return "\n".join(parts)
+
+
+def get_site_chunks(max_chars: int = 1000) -> list[dict[str, str]]:
+    files = sorted(
+        path
+        for path in CONTENT_DIR.rglob("*")
+        if path.is_file()
+        and path.suffix.lower() in SUPPORTED_CONTENT_SUFFIXES
+    ) if CONTENT_DIR.exists() else []
+
+    chunks = []
+
+    for path in files:
+        text = path.read_text(encoding="utf-8").strip()
+        if not text:
+            continue
+
+        paragraphs = [p.strip() for p in text.split("\n\n") if p.strip()]
+        current = ""
+
+        for paragraph in paragraphs:
+            if current and len(current) + len(paragraph) + 2 > max_chars:
+                chunks.append({"source": path.stem, "text": current})
+                current = ""
+
+            while len(paragraph) > max_chars:
+                chunks.append({
+                    "source": path.stem,
+                    "text": paragraph[:max_chars],
+                })
+                paragraph = paragraph[max_chars:]
+
+            current = f"{current}\n\n{paragraph}".strip()
+
+        if current:
+            chunks.append({"source": path.stem, "text": current})
+
+    return chunks

@@ -2,7 +2,7 @@ import logging
 
 from fastapi import APIRouter, HTTPException  # type: ignore[import-not-found]
 from app.schemas.ask import AskIn, AskOut
-from app.services import gemini, content
+from app.services import gemini, content, retriever
 
 router = APIRouter(prefix="/api", tags=["ask"])
 logger = logging.getLogger(__name__)
