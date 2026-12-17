@@ -1,1 +1,15 @@
-[]
+ {
+    "Project1":
+        {
+          "slug": "API_Rate_Limiter",
+          "name": "API Rate Limiter",
+          "summary": "API rate limiter implemented with FastAPI.",
+          "stack": ["In Progress"],
+          "links": [
+            {
+              "label": "GitHub",
+              "href": "https://rate-limiter-aknn.onrender.com/docs"
+            }
+          ]
+        }
+}

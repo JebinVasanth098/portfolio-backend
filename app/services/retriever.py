@@ -1,7 +1,6 @@
 from pgvector.psycopg import register_vector
-
+from pgvector import Vector
 from app.services import database, gemini
-
 
 async def retrieve_site_chunks(
     question: str,
@@ -11,6 +10,8 @@ async def retrieve_site_chunks(
         question,
         task_type="RETRIEVAL_QUERY",
     )
+
+    query_vector = Vector(query_embedding)
 
     with database.get_connection() as conn:
         register_vector(conn)
@@ -23,7 +24,7 @@ async def retrieve_site_chunks(
                 ORDER BY embedding <=> %s
                 LIMIT %s
                 """,
-                (query_embedding, query_embedding, top_k),
+                (query_vector, query_vector, top_k),
             )
             rows = cur.fetchall()
 

@@ -1,1 +1,11 @@
-{ "name": "Jebin", "role": "Backend engineer", "headline": "Lorem ipsum", "intro": "Lorem ipsum dolor sit amet." }
+{
+"name": "Jebin Vasanth",
+  "role": "Software Engineer",
+  "headline": "Software engineer building backend systems and reliable applications.",
+  "intro": "Software Engineer at Mastercard, passionate about backend development, system design, and building scalable applications.",
+  "email": "jebinvasanth2020@gmail.com",
+  "links": [
+    { "label": "GitHub", "href": "https://github.com/JebinVasanth098/" },
+    { "label": "LinkedIn", "href": "https://in.linkedin.com/in/jebin-vasanth-652b93226" }
+  ]
+}

@@ -1,1 +1,22 @@
-[]
+{
+  "experience": [
+    {
+      "role": "Software Engineer",
+      "org": "Mastercard",
+      "period": "2025 to present",
+      "summary":"Working as a software engineer at Mastercard, where I am responsible for creating data viz, data pipelines,developing R packages and building internal tools for data analysis and visualization."
+    },
+    {
+      "role": "Data Analyst",
+      "org": "TCS",
+      "period": "2024 to 2025",
+      "summary":"Worked as a data analyst at TCS, where I was responsible for analyzing large datasets, creating reports and dashboards, and providing insights to support business decisions."
+    },
+    {
+      "role": "Front End Developer",
+      "org": "Thermo Fisher Scientific",
+      "period": "2023 to 2023",
+      "summary":"Worked as a front end developer at Thermo Fisher Scientific, where I was responsible for creating responsive and interactive web applications using modern JavaScript frameworks."
+    }
+  ]
+}

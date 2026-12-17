@@ -1,4 +1,4 @@
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException  # type: ignore[reportMissingImports]
 
 from app.schemas.content import Post, PostSummary
 from app.services import content
